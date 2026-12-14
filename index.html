@@ -746,7 +746,7 @@
         timerState.targetPhaseSec = appConfig.restSec;
       }
 
-      if (newPhase !== PHASE.IDLE) {
+      if (newPhase !== PHASE.IDLE && newPhase !== PHASE.PREP) {
         playWhistleSound();
       }
       renderUI();
