@@ -460,7 +460,7 @@
         osc2.type = 'sawtooth';
         osc2.frequency.value = FREQ * 1.005;
 
-        const mix = ctx.createGain();
+        const mix = audioCtx.createGain();
         mix.gain.value = 0.35;
         osc1.connect(mix);
         osc2.connect(mix);
